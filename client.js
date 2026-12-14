@@ -1,5 +1,5 @@
 window.__ModuleLoader__.load({
-  id: '@local/dsh-whale-dialog',
+  id: 'dsh-whale-dialog',
   factory(require) {
     const React = require('react')
     const ReactDOM = require('react-dom')
@@ -68,7 +68,7 @@ window.__ModuleLoader__.load({
     const BACKUP_CHARACTER_LIMIT = 50
     const CHARACTER_PACK_VERSION = 1
     const CHARACTER_PACK_LIMIT = 25 * 1024 * 1024
-    const PLUGIN_VERSION = '0.16.0beta'
+    const PLUGIN_VERSION = '0.17.0-beta'
     const FEEDBACK_ISSUE_URL = 'https://github.com/0nlyLetter/dsh-whale-dialog/issues/new'
     const DIAGNOSTIC_LIMIT = 8
     const DEFAULT_SETTINGS = {

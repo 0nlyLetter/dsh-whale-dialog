@@ -1,5 +1,15 @@
 # 更新日志 · Changelog
 
+## 0.17.0-beta — 2026-12-14
+
+**包名变更 + 版本号格式修正。** 安装后启用的是 `dsh-whale-dialog`，不再是 `@local/dsh-whale-dialog`——`@local/` 是本地开发用的 scope，不适合公开发布，也容易与其他 `@local/*` 插件撞名。
+
+### 调整
+
+- **包名**：`@local/dsh-whale-dialog` → `dsh-whale-dialog`。`package.json`、`cordis.patch.yml` 与 `client.js` 的模块 id 已同步为同一个名字（DSH 要求客户端模块 id 等于包名）。
+- **版本号**：`0.16.0beta` → `0.17.0-beta`。旧写法不符合 semver 规范（预发布部分缺少连字符），会让 npm/pnpm 解析和版本比较失效。
+- **升级提示**：装过 0.16.x 的请先移除旧插件再按 README 重新安装。鲸鱼数据存在 `dsh.whale-dialog.*` 下，与包名无关，不会丢。
+
 ## 0.16.0beta — 2026-11-18
 
 测试版。这一版把「鲸鱼对话」从全局视图改成**按会话开启**。

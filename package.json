@@ -1,6 +1,6 @@
 {
-  "name": "@local/dsh-whale-dialog",
-  "version": "0.16.0beta",
+  "name": "dsh-whale-dialog",
+  "version": "0.17.0-beta",
   "license": "MIT",
   "type": "module",
   "description": "Blue visual-novel dialogue view enabled per session from the native sidebar entry; a background picker with illustration and classic previews (bubbles preserved), IndexedDB character storage, character packs, JSON backup, diagnostics and one-click feedback, fifteen emotion portraits, automatic expressions, personas, history and an in-frame composer.",

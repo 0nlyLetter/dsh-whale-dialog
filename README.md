@@ -49,19 +49,19 @@
    https://github.com/0nlyLetter/dsh-whale-dialog
    ```
 
-4. 安装完成后启用 `@local/dsh-whale-dialog`。
+4. 安装完成后启用 `dsh-whale-dialog`。
 5. 刷新 Web GUI。
 
 这个仓库已经包含构建好的 `client.js`，**不需要额外安装依赖或执行构建**。
 
 ### 本地安装
 
-把仓库放到 DSH profile 能解析到 `@local/dsh-whale-dialog` 的位置（软链接或复制到本地包目录都可以），然后在 profile 的 bundle 配置中加入：
+把仓库放到 DSH profile 能解析到 `dsh-whale-dialog` 的位置（软链接或复制到本地包目录都可以），然后在 profile 的 bundle 配置中加入：
 
 ```yaml
 - insert:
     - id: whale-dialog
-      name: '@local/dsh-whale-dialog'
+      name: 'dsh-whale-dialog'
 ```
 
 启用后刷新 Web GUI。
