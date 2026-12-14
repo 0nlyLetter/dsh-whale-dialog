@@ -1,6 +1,6 @@
 {
   "meta": {
     "title": "Whale Dialog",
-    "description": "A blue visual-novel dialogue box with a background picker featuring illustration and classic previews while preserving bubbles; native sidebar shortcut and session chooser; character packs, backup, diagnostics and feedback; automatic expressions, personas and history."
+    "description": "A blue visual-novel dialogue box that is enabled per session from the sidebar entry; includes a background picker (illustration and classic previews), character packs, backup, diagnostics and feedback, automatic expressions, personas and history."
   }
 }

@@ -1,9 +1,9 @@
 {
   "name": "@local/dsh-whale-dialog",
-  "version": "0.15.9beta",
+  "version": "0.16.0beta",
   "license": "MIT",
   "type": "module",
-  "description": "Blue visual-novel dialogue view with a native sidebar shortcut and session chooser, a background picker with illustration and classic previews (bubbles preserved), IndexedDB character storage, character packs, JSON backup, diagnostics and one-click feedback, fifteen emotion portraits, automatic expressions, personas, history and an in-frame composer.",
+  "description": "Blue visual-novel dialogue view enabled per session from the native sidebar entry; a background picker with illustration and classic previews (bubbles preserved), IndexedDB character storage, character packs, JSON backup, diagnostics and one-click feedback, fifteen emotion portraits, automatic expressions, personas, history and an in-frame composer.",
   "keywords": [
     "dsh",
     "deepseek-harness",
